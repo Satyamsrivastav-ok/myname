@@ -1,0 +1,270 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form container */
+form {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+input[type="text"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+input[type="reset"] {
+    background-color: #6c757d;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+input[type="reset"]:hover {
+    background-color: #5a6268;
+}
+
+/* Label styling */
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    form {
+        width: 90%;
+        padding: 20px;
+    }
+}
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Dark Blue Background */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0f24 0%, #102a47 100%);
+}
+
+/* Dashboard Container */
+.dashboard {
+  display: flex;
+  width: 90%;
+  max-width: 1200px;
+  height: 90vh;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(0, 183, 255, 0.4);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: rgba(10, 20, 50, 0.9);
+  color: white;
+  padding: 25px 20px;
+  box-shadow: inset -2px 0 10px rgba(0, 255, 255, 0.1);
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #00bfff;
+  text-shadow: 0 0 10px #00bfff;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 18px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+  background-color: rgba(0, 191, 255, 0.2);
+  color: #00bfff;
+  box-shadow: 0 0 8px #00bfff;
+}
+
+/* Main Content */
+.main-content {
+  flex-grow: 1;
+  padding: 30px 40px;
+  overflow-y: auto;
+  color: white;
+}
+
+/* Header */
+header h1 {
+  font-size: 28px;
+  color: #ffffff;
+  text-shadow: 0 0 12px #00bfff;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #00bfff;
+  display: inline-block;
+}
+
+/* Profile Card */
+.profile-card {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.2);
+  margin-bottom: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.4);
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  margin-right: 25px;
+  border: 3px solid #00bfff;
+  box-shadow: 0 0 15px #00bfff;
+}
+
+.info h2 {
+  color: #ffffff;
+  text-shadow: 0 0 8px #00bfff;
+}
+
+.info p {
+  color: #d0e7ff;
+  margin: 5px 0;
+}
+
+/* Academic Info */
+.academic-info {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.2);
+  margin-top: 25px;
+}
+
+.academic-info h2 {
+  color: #ffffff;
+  text-shadow: 0 0 8px #00bfff;
+  margin-bottom: 10px;
+}
+
+.academic-info table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #ffffff;
+}
+
+.academic-info th, .academic-info td {
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.academic-info th {
+  background-color: rgba(0, 191, 255, 0.2);
+  text-shadow: 0 0 5px #00bfff;
+}
+
+/* Progress Section */
+.progress {
+  margin-top: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 191, 255, 0.2);
+}
+
+.progress h2 {
+  color: #ffffff;
+  text-shadow: 0 0 8px #00bfff;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 191, 255, 0.3);
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #00bfff, #0072ff);
+  height: 25px;
+  text-align: center;
+  color: #fff;
+  font-weight: bold;
+  line-height: 25px;
+  border-radius: 25px;
+}
